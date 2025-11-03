@@ -1,3 +1,27 @@
-# Python Package Exercise
+[![CI](https://github.com/swe-students-fall2025/3-python-package-team_cascade/actions/workflows/ci.yml/badge.svg?branch=pipfile-experiment)](https://github.com/swe-students-fall2025/3-python-package-team_cascade/actions/workflows/ci.yml)
 
-An exercise to create a Python package, build it, test it, distribute it, and use it. See [instructions](./instructions.md) for details.
+# StudyPet
+
+## Team Members
+
+- [Catherine Yu](https://github.com/catherineyu2014)
+- [Leo Fu](https://github.com/LeoFYH)
+- [JunHao Chen](https://github.com/JunHaoChen16)
+- [Majo Salgado](https://github.com/mariajsalgadoq)
+- [Zeba Shafi](https://github.com/Zeba-Shafi)
+
+## Installation
+
+Install from PyPI:
+
+```bash
+pip install study-pet
+```
+
+Or install from source:
+
+```bash
+git clone https://github.com/swe-students-fall2025/3-python-package-team_cascade.git
+cd team_cascade
+pipenv install --dev
+```
