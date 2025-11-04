@@ -35,6 +35,11 @@ print(snacktime.random_treat())
 print(snacktime.recipe_salad(serves=2, dressing="balsamic"))
 ```
 
+### Example program
+Run:
+```bash
+pipenv run python examples/demo.py
+
 ---
 
 ## 🧾 Example Output
@@ -112,8 +117,4 @@ Steps
 
 Developed by **Team Solace** for *Software Engineering (Fall 2025)*  
 as part of the Python Package exercise.  
-This project demonstrates collaboration, testing, automation, and packaging best practices.
-
----
-
-**Enjoy your snacks and code responsibly! 🍪🥗🍫**
+This project demonstrates collaboration, testing, automation, and packaging best p
