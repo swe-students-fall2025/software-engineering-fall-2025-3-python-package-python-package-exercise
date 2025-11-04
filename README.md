@@ -108,7 +108,7 @@ Steps
 | **Version** | 0.3.0 |
 | **Author** | Team Solace |
 | **License** | GLP 3.0 |
-| **Language** | Python 3.9+ |
+| **Language** | Python 3.10, 3.11 |
 | **PyPI Page** | [https://pypi.org/project/snacktime/0.3.0/](https://pypi.org/project/snacktime/0.3.0/) |
 
 ---
