@@ -279,6 +279,7 @@ Want to see all functions in action? Check out our [example.py](https://github.c
         
 ```
 
+
 ## 🛠️ For Contributors
 
 Want to contribute to bloomsays? We'd love your help! Here's how to set up your development environment:
